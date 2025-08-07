@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form </title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+
+  <div class="wrapper">
+
+    <div class="container">
+      <h2>Registration Form</h2>
+      <form>
+        <div class="form-group">
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" name="fullname" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required>
+        </div>
+
+        <div class="form-group">
+          <label>Gender</label>
+          <div class="inline-group">
+            <input type="radio" id="male" name="gender" value="Male"> Male 
+            <input type="radio" id="female" name="gender" value="Female"> Female
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Hobbies</label>
+          <div class="inline-group">
+            <input type="checkbox" name="hobbies" value="Reading"> Reading
+            <input type="checkbox" name="hobbies" value="Music"> Music
+            <input type="checkbox" name="hobbies" value="Sports"> Sports
+            <input type="checkbox" name="hobbies" value="Travel"> Travel
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="about">Myself</label>
+          <textarea id="about" name="about" rows="4" placeholder="Tell about yourself..."></textarea>
+        </div>
+
+        <input class="btn" type="submit" value="Submit">
+      </form>
+
+      <button class="play-btn" onclick="showAudio()">▶ Audio</button>
+      <div id="audio-container" class="hidden">
+        <audio controls>
+          <source src="assets/audio/Nattu Nattu.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+    </div>
+
+    
+    <div class="video-container">
+      <button class="video-btn" onclick="showVideo()">▶ Play Video</button>
+      <div id="video-container" class="hidden">
+        <video controls>
+          <source src="assets/video/11755921-uhd_4096_2160.mp4" type="video/mp4">
+        </video>
+      </div>
+             
+              
+    <div class="iframe-box">
+        <h4>External Preview (iframe)</h4>
+        <iframe src="https://example.com" width="100%" height="200" loading="lazy"></iframe>
+    </div>
+
+    </div>
+  </div>
+
+  <script src="scripts/app.js"></script>
+</body>
+</html>
